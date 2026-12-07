@@ -75,7 +75,7 @@ def main():
         out = HERE / "output"
         out.mkdir(exist_ok=True)
         (out / "report.html").write_text(page(summary, rows), encoding="utf-8")
-        print(f"Open output/report.html to see the report.")
+        print("Open output/report.html to see the report.")
     return 0
 
 
