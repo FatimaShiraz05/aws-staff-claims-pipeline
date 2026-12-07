@@ -1,0 +1,14 @@
+claim_id,employee_id,date,category,amount,km,receipt
+C1001,E001,2026-11-03,meal,32.50,,yes
+C1002,E001,2026-11-03,meal,25.00,,yes
+C1003,E001,2026-11-04,mileage,,84,no
+C1004,E002,2026-11-05,parking,45.00,,yes
+C1005,E002,2026-11-06,travel,180.00,,no
+C1006,E002,2026-11-06,travel,120.00,,yes
+C1007,E003,2026-11-31,meal,20.00,,yes
+C1008,E003,2026-11-10,meal,"1,200.00",,yes
+C1008,E003,2026-11-11,parking,8.00,,yes
+C1009,E003,2026-11-12,parking,8.00,,yes
+C1010,E004,2026-11-12,mileage,,0,no
+C1011,E004,2026-11-13,printing,15.00,,yes
+C1012,E004,2026-11-14,meal,49.99,,yes
