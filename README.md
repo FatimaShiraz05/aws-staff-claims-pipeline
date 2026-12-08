@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/FatimaShiraz05/aws-staff-claims-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/FatimaShiraz05/aws-staff-claims-pipeline/actions/workflows/ci.yml)
 
+**▶ Animated demo, no install: [fatimashiraz05.github.io/aws-staff-claims-pipeline](https://fatimashiraz05.github.io/aws-staff-claims-pipeline/)** (replay of a real tested run)
+
 A serverless pipeline for a small company in Malaysia that pays staff claims (meals, parking, mileage, travel).
 HR or finance drops the month's claims CSV into an S3 folder. A Lambda function checks every claim against
 the company policy, saves the claims in DynamoDB, and writes a report back to S3.
